@@ -2,7 +2,7 @@
 
 ### 💻 Investment Analyst | Full-Stack Developer | Fintech Enthusiast
 
-I connect **finance** and **technology** to create real-world solutions that simplify analysis and decision-making. Certified by **ANBIMA** (CEA, CPA-20) and a member of an **RPPS Investment Committee**, I design products that transform data into insight—using Django, React, and AI. I am currently seeking opportunities as an **Investment / Research / Portfolio Analyst** where I can unite my analytical and technical expertise to deliver data-driven insights.
+I connect **finance** and **technology** to create real-world solutions that simplify analysis and decision-making. Certified by **ANBIMA** (CEA, CPA-20) and a member of an **RPPS Investment Committee**, I design products that transform data into insight—using Django, React, and AI.
 
 ---
 
@@ -10,7 +10,7 @@ I connect **finance** and **technology** to create real-world solutions that sim
 
 *   **Focus:** I specialize in **Django, JavaScript, React, React Native, PostgreSQL, and AI integrations**, developing dashboards, analytics systems, and web apps that automate reporting and accelerate decision-making.
 *   **Certifications:** CEA (ANBIMA), CPA-20 (ANBIMA), and CNPI (in preparation).
-*   **Education:** Technology degree in Public Management (IFMA, 2022) and currently in the **5th period of Information Systems (UFPI)**, alongside studies in Letters – English (Uniasselvi).
+*   **Education:** Technology degree in Public Management (IFMA, 2022) and currently in the Information Systems (UFPI)**, alongside studies in Letters – English (Uniasselvi).
 
 ---
 
